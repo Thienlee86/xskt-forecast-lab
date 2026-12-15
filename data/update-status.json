@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-15T08:38:21.929Z",
+  "checkedAt": "2026-12-15T10:18:40.197Z",
   "source": "https://raw.githubusercontent.com/Thienlee86/du-bao-xsmn/main/data/xsmn_seed.json",
   "status": "updated",
   "added": 3,
   "total": 2100,
   "provinces": 21,
-  "latestDate": "2026-12-14"
+  "latestDate": "2026-12-15"
 }
